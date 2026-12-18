@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #eef5f0;
+}
+
+/* Header - Mas Buhay na Design */
+.header {
+  background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 45%, #52b788 100%);
+  color: white;
+  padding: 35px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border-bottom: 4px solid #ffd166; /* Gold accent line */
+}
+
+.logo img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  border: 3px solid #ffd166; /* Gold border sa paligid ng logo */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+  transform: rotate(6deg) scale(1.05); /* Gumagalaw nang konti pag tinapatan */
+}
+
+.title-group h1 {
+  font-size: 34px;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.35);
+  margin-bottom: 4px;
+}
+
+.title-group p {
+  font-size: 15px;
+  color: #d8f3dc;
+  font-style: italic;
+}
+
+/* Navigation - Mas Moderno */
+.nav {
+  background-color: #143627;
+  text-align: center;
+  padding: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 20px; /* Pill-shaped hover effect */
+  transition: all 0.3s ease;
+}
+
+.nav a:hover {
+  background-color: #ffd166;
+  color: #1b4332;
+}
+
+
+/* Sections */
+.box {
+  max-width: 850px;
+  margin: 25px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #2d6a4f;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #95d5b2;
+  padding-bottom: 5px;
+}
+
+/* Home */
+.home {
+  text-align: center;
+}
+
+.home img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+/* About */
+.about p {
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+/* Gallery */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.04);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Contact */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btns {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+button[type="submit"] { background-color: #2d6a4f; }
+button[type="reset"] { background-color: #6c757d; }
+
+/* Footer */
+.footer {
+  background-color: #1b4332;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
