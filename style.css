@@ -10,7 +10,7 @@ html {
   background-color: #eef5f0;
 }
 
-/* Header - Mas Buhay na Design */
+/* Header */
 .header {
   background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 45%, #52b788 100%);
   color: white;
@@ -19,7 +19,7 @@ html {
   align-items: center;
   justify-content: center;
   gap: 20px;
-  border-bottom: 4px solid #ffd166; /* Gold accent line */
+  border-bottom: 4px solid #ffd166;
 }
 
 .logo img {
@@ -28,13 +28,13 @@ html {
   border-radius: 50%;
   object-fit: cover;
   display: block;
-  border: 3px solid #ffd166; /* Gold border sa paligid ng logo */
+  border: 3px solid #ffd166; 
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
 }
 
 .logo img:hover {
-  transform: rotate(6deg) scale(1.05); /* Gumagalaw nang konti pag tinapatan */
+  transform: rotate(6deg) scale(1.05); 
 }
 
 .title-group h1 {
@@ -50,7 +50,7 @@ html {
   font-style: italic;
 }
 
-/* Navigation - Mas Moderno */
+/* Navigation */
 .nav {
   background-color: #143627;
   text-align: center;
@@ -67,7 +67,7 @@ html {
   margin: 0 10px;
   padding: 8px 16px;
   font-weight: bold;
-  border-radius: 20px; /* Pill-shaped hover effect */
+  border-radius: 20px; 
   transition: all 0.3s ease;
 }
 
